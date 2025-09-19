@@ -1,0 +1,5 @@
+{
+  "name": "Consumption Quotient (CQ) Tracker",
+  "description": "An application to help you track and understand your monthly consumption habits. Calculate your VQ score, visualize your progress over time, and get AI-powered insights to become a more conscious consumer.",
+  "requestFramePermissions": []
+}
